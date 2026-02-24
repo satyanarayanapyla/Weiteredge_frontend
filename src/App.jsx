@@ -1,4 +1,5 @@
-import ChatWindow from "./components/chatWindow";
+
+import ChatWindow from "./components/ChatWindow";
 import NewChatButton from "./components/NewChatButton";
 
 
